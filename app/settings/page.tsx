@@ -124,10 +124,30 @@ export default function SettingsPage() {
           exam_date?: string | null;
           date_note?: string;
           is_baseline?: boolean;
-          total?: { score?: number; score_type?: string };
+          comparability?: "comparable" | "incomparable";
+          comparability_note?: string;
+          total?: {
+            score?: number;
+            raw_score?: number;
+            ranked_score?: number;
+            max_score?: number;
+            score_type?: string;
+            class_rank?: number;
+            school_rank?: number;
+          };
           subjects?: Record<
             string,
-            { score: number; score_type?: string }
+            {
+              score: number;
+              raw_score?: number;
+              ranked_score?: number;
+              max_score?: number;
+              score_type?: string;
+              comparability?: "comparable" | "incomparable";
+              class_rank?: number;
+              school_rank?: number;
+              notes?: string;
+            }
           >;
           source?: { type?: string };
         }>;
@@ -144,7 +164,8 @@ export default function SettingsPage() {
       );
       const toAdd: Exam[] = [];
       for (const record of records) {
-        const date = record.exam_date || new Date().toISOString().slice(0, 10);
+        // 未提供日期时保留空值，不用导入当天日期伪造考试时间。
+        const date = record.exam_date ?? "";
         const examType = record.exam_name || record.exam_id || "未命名考试";
         const key = `${examType}__${date}`;
         if (existingKeys.has(key)) continue;
@@ -152,27 +173,54 @@ export default function SettingsPage() {
         for (const subj of ["chinese", "math", "english", "physics", "chemistry", "biology"] as Subject[]) {
           const s = record.subjects?.[subj];
           if (!s) continue;
-          const isRanked = s.score_type === "赋分成绩";
+          const isRanked = typeof s.ranked_score === "number" || s.score_type === "赋分成绩";
+          const rawScore =
+            typeof s.raw_score === "number"
+              ? s.raw_score
+              : isRanked
+              ? 0
+              : s.score;
+          const rankedScore =
+            typeof s.ranked_score === "number"
+              ? s.ranked_score
+              : isRanked
+              ? s.score
+              : undefined;
           subjectScores.push({
             subject: subj,
-            rawScore: isRanked ? 0 : s.score,
-            rankedScore: isRanked ? s.score : undefined,
+            rawScore,
+            rankedScore,
             scoreType: isRanked ? "ranked" : "raw",
-            comparability: "comparable",
+            comparability: s.comparability ?? record.comparability ?? "comparable",
+            maxScore: s.max_score,
+            classRank: s.class_rank,
+            schoolRank: s.school_rank,
           });
         }
         const totalScoreType =
-          record.total?.score_type === "总分赋分成绩" ? "ranked" : "raw";
+          typeof record.total?.ranked_score === "number" ||
+          record.total?.score_type === "总分赋分成绩"
+            ? "ranked"
+            : "raw";
         const exam: Exam = {
           id: genId(),
           date,
           examType,
           isBaseline: record.is_baseline === true,
           isArchived: false,
-          totalScore: parseFloat(Number(record.total?.score ?? 0).toFixed(2)),
+          totalScore: parseFloat(Number(record.total?.ranked_score ?? record.total?.score ?? 0).toFixed(2)),
           totalScoreType,
+          rawTotalScore: record.total?.raw_score,
+          totalMaxScore: record.total?.max_score,
+          classRank: record.total?.class_rank,
+          schoolRank: record.total?.school_rank,
           subjectScores,
-          notes: `${record.date_note ?? ""} · 来源：${record.source?.type ?? "unknown"}`.trim(),
+          notes: [
+            record.date_note,
+            record.comparability_note,
+            `来源：${record.source?.type ?? "unknown"}`,
+            ...Object.values(record.subjects ?? {}).map((s) => s.notes).filter(Boolean),
+          ].filter(Boolean).join(" · "),
         };
         toAdd.push(exam);
         existingKeys.add(key);
