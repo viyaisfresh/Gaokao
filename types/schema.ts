@@ -35,6 +35,9 @@ export interface SubjectScore {
   rankedScore?: number;
   scoreType: ScoreType;
   comparability: Comparability;
+  maxScore?: number;
+  classRank?: number;
+  schoolRank?: number;
 }
 
 export interface Exam {
@@ -45,6 +48,10 @@ export interface Exam {
   isArchived: boolean;
   totalScore: number;
   totalScoreType: ScoreType;
+  rawTotalScore?: number;
+  totalMaxScore?: number;
+  classRank?: number;
+  schoolRank?: number;
   subjectScores: SubjectScore[];
   notes?: string;
 }
