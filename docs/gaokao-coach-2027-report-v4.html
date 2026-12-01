@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f5f0">
+<title>Gaokao Coach｜2027高考学情与成绩报告 V4</title>
+<style>
+:root{--bg:#f7f5f0;--paper:#fffefa;--ink:#242321;--muted:#77736c;--line:#e9e4da;--orange:#d9912f;--green:#648b73;--red:#bd765e;--blue:#71899a;--radius:18px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.58}
+.wrap{max-width:980px;margin:auto;padding:22px 16px 48px}header{padding:24px 4px 20px}.eyebrow{font-size:11px;letter-spacing:.16em;color:var(--orange);font-weight:800}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:10px 0}h2{font-size:20px;margin:0}h3{font-size:15px;margin:0 0 10px}.sub,.note{color:var(--muted);font-size:12px}
+.pills{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.pill,.tag{display:inline-block;border-radius:99px;padding:5px 9px;background:#fff2dc;color:#875b1d;font-size:11px;font-weight:700}.green{background:#eaf2eb;color:#50745b}.blue{background:#eaf0f5;color:#4d6577}.red{background:#f7ebe6;color:#a35e49}
+.grid{display:grid;gap:13px}.metrics{grid-template-columns:repeat(4,minmax(0,1fr));margin:14px 0}.two{grid-template-columns:1.05fr .95fr}.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:17px;box-shadow:0 7px 22px rgba(45,38,25,.045)}
+.metric .label{font-size:12px;color:var(--muted)}.metric .value{font-size:clamp(23px,4vw,32px);font-weight:850;letter-spacing:-.04em;margin:4px 0}.metric .hint{font-size:11px;color:var(--muted)}
+.section{margin-top:24px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:0 2px 11px}
+.callout{border-left:3px solid var(--orange);padding:10px 12px;background:#fff8eb;border-radius:0 10px 10px 0;font-size:13px}.callout.red{border-color:var(--red);background:#f8eeea}.callout.green{border-color:var(--green);background:#edf4ee}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:9px 7px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:11px;color:var(--muted);font-weight:650}td.num{text-align:right;font-variant-numeric:tabular-nums}
+.bar-row{display:grid;grid-template-columns:80px 1fr 58px;gap:9px;align-items:center;margin:12px 0;font-size:12px}.track{height:9px;background:#eeeae2;border-radius:99px;overflow:hidden}.fill{height:100%;background:var(--orange);border-radius:99px}
+.small{font-size:11px;color:var(--muted)}ul,ol{padding-left:19px;margin:8px 0}li{margin:5px 0;font-size:13px}.footer{margin-top:26px;border-top:1px solid var(--line);padding:15px 4px;font-size:11px;color:var(--muted)}
+.nav{position:sticky;top:0;z-index:4;display:flex;gap:6px;overflow:auto;padding:8px 0;background:rgba(247,245,240,.93);backdrop-filter:blur(10px)}.nav a{white-space:nowrap;text-decoration:none;color:#625e56;background:var(--paper);border:1px solid var(--line);border-radius:99px;padding:6px 10px;font-size:11px}
+@media(max-width:680px){.wrap{padding:12px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.three{grid-template-columns:1fr}.card{padding:14px}table{font-size:11px}th,td{padding:8px 5px}}
+@media print{body{background:white}.nav{display:none}.card{box-shadow:none;break-inside:avoid}.wrap{max-width:none}}
+</style>
+</head>
+<body><div class="wrap">
+<header>
+  <div class="eyebrow">GAOKAO COACH / STUDENT REPORT · V4</div>
+  <h1>2027 广东高考<br>学情与成绩档案</h1>
+  <div class="sub">广东新高考 · 物理 / 化学 / 生物 · 数据更新：2026年12月1日</div>
+  <div class="pills"><span class="pill">2027届高三</span><span class="pill green">考试档案已更正</span><span class="pill blue">原始分 / 赋分分开记录</span></div>
+</header>
+<nav class="nav">
+<a href="#latest">最新三模</a><a href="#history">考试时间线</a><a href="#subjects">六科分析</a><a href="#english">英语专项</a><a href="#forecast">预测口径</a><a href="#actions">下一步</a>
+</nav>
+
+<section id="latest">
+<div class="grid metrics">
+ <div class="card metric"><div class="label">三模赋分总分</div><div class="value">363.5</div><div class="hint">/ 749.96 · 成绩单标注</div></div>
+ <div class="card metric"><div class="label">三模原始总分</div><div class="value">312.5</div><div class="hint">/ 749.96 · 成绩单标注</div></div>
+ <div class="card metric"><div class="label">班级排名</div><div class="value">28 / 45</div><div class="hint">三模总分排名</div></div>
+ <div class="card metric"><div class="label">学校排名</div><div class="value">638</div><div class="hint">三模总分排名</div></div>
+</div>
+<div class="callout red"><b>重要数据更正：</b>此前被误认为三模的 403.81 分成绩，实际为高二下学期期中考试。真正的高三三模是本页记录的原始总分 312.5、赋分总分 363.5。旧报告 V2/V3 的「最新考试」说法不再代表当前最新考试。</div>
+<div class="card" style="margin-top:13px">
+<h3>三模科目成绩（按成绩单记录）</h3>
+<table>
+<tr><th>科目</th><th>原始分</th><th>赋分</th><th>班级排名</th><th>学校排名</th></tr>
+<tr><td>语文</td><td class="num">91 / 150</td><td class="num">—</td><td class="num">18</td><td class="num">564</td></tr>
+<tr><td>数学</td><td class="num">48 / 150</td><td class="num">—</td><td class="num">23</td><td class="num">588</td></tr>
+<tr><td>英语</td><td class="num">76.5 / 120（笔试）</td><td class="num">—</td><td class="num">24</td><td class="num">533</td></tr>
+<tr><td>物理</td><td class="num">27 / 100</td><td class="num">—</td><td class="num">27</td><td class="num">616</td></tr>
+<tr><td>化学</td><td class="num">31 / 100</td><td class="num"><b>60</b></td><td class="num">19</td><td class="num">564</td></tr>
+<tr><td>生物</td><td class="num">39 / 100</td><td class="num">未显示</td><td class="num">未显示</td><td class="num">未显示</td></tr>
+</table>
+<p class="small">生物赋分 61 只能由 363.5 总赋分减去其他已知赋分分项反算得到，属于余额推算，不是截图直接确认的官方分项，本报告不将其作为已核实数据。英语 76.5 是用户确认的 120 分制笔试卷面分；听说口语部分另计，成绩单没有单列该部分得分。</p>
+</div>
+</section>
+
+<section class="section" id="history">
+<div class="section-head"><h2>五次正式考试记录</h2><span class="note">按已知时间顺序；日期缺失不补造</span></div>
+<div class="card">
+<table>
+<tr><th>考试</th><th>总分 / 口径</th><th>排名</th><th>数据用途</th></tr>
+<tr><td>高二下期中<br><span class="small">日期待补</span></td><td class="num">403.81<br><span class="small">赋分 / 749.96</span></td><td class="num">班18 · 校778</td><td>历史存档；此前误标为三模，现已更正</td></tr>
+<tr><td>高二下期末<br><span class="small">2026-06-30</span></td><td class="num">358.77<br><span class="small">基线总分</span></td><td class="num">未提供</td><td><span class="tag green">进步评分基线</span></td></tr>
+<tr><td>高三一模<br><span class="small">2026-10-20</span></td><td class="num">363<br><span class="small">原记录总分口径待复核</span></td><td class="num">班26 · 校608</td><td>保留原始录入；总分口径需审阅</td></tr>
+<tr><td>高三二模<br><span class="small">2026-11-03</span></td><td class="num">353.76<br><span class="small">赋分总分</span></td><td class="num">校625 · 班级未提供</td><td>历史考试记录</td></tr>
+<tr><td><b>高三三模</b><br><span class="small">日期待补</span></td><td class="num"><b>363.5</b><br><span class="small">赋分；原始 312.5</span></td><td class="num">班28 · 校638</td><td><span class="tag green">当前最新</span></td></tr>
+</table>
+<div class="callout" style="margin-top:12px">另有较早的约 324 分记录，按既有项目约定只作历史存档，不纳入进步评分或预测。考试记录总数为 5 次；324 分不计入这 5 次正式考试序列。</div>
+</div>
+<div class="card" style="margin-top:13px">
+<h3>成绩口径说明</h3>
+<ul>
+<li>403.81 是高二下期中，不是三模；该记录考试日期未知，暂不参与可比趋势计算。</li>
+<li>358.77 是高二下期末，当前进步评分基线锚点。</li>
+<li>一模总分 363 的科目分项涉及不同科目计分标注，尚未完成总分口径复核。</li>
+<li>二模 353.76 为赋分总分。</li>
+<li>三模同时记录原始总分 312.5 和赋分总分 363.5。考试日期尚未提供，且与历史考试口径的可比性尚待确认。</li>
+</ul>
+</div>
+</section>
+
+<section class="section" id="subjects">
+<div class="section-head"><h2>三模学科诊断</h2><span class="note">成绩与排名均以本次截图为准</span></div>
+<div class="grid two">
+<div class="card">
+<h3>当前主要风险</h3>
+<div class="bar-row"><span>物理</span><div class="track"><div class="fill" style="width:27%;background:var(--red)"></div></div><b>27 / 100</b></div>
+<div class="bar-row"><span>数学</span><div class="track"><div class="fill" style="width:32%;background:var(--red)"></div></div><b>48 / 150</b></div>
+<div class="bar-row"><span>英语笔试</span><div class="track"><div class="fill" style="width:63.75%;background:var(--orange)"></div></div><b>76.5 / 120</b></div>
+<div class="callout red" style="margin-top:12px">物理原始分 27、班级排名 27/45，是当前最明显的低分项。数学 48/150，基础分与中档题得分空间较大。两科都应以试卷级失分分析决定训练切入点。</div>
+</div>
+<div class="card">
+<h3>相对可保持的部分</h3>
+<ul>
+<li><b>语文：</b>91/150，班级第18；一模为78.5，表面增加12.5分，但仍需考虑试卷难度差异。</li>
+<li><b>化学：</b>原始31、赋分60，班级第19。应结合原始分失分模块和赋分位置判断训练投入。</li>
+<li><b>生物：</b>原始39；截图没有赋分和排名，暂不作排名判断。</li>
+<li><b>英语：</b>笔试76.5/120，已收到三模8页原卷，作文答题纸待补。</li>
+</ul>
+</div>
+</div>
+<div class="card" style="margin-top:13px">
+<h3>与一模的观察性对照（不等于难度校正后的能力变化）</h3>
+<table>
+<tr><th>科目</th><th>一模记录</th><th>三模原始分</th><th>观察</th></tr>
+<tr><td>语文</td><td>78.5 / 150</td><td>91 / 150</td><td>增加 12.5；需核对试卷难度</td></tr>
+<tr><td>数学</td><td>69 / 150</td><td>48 / 150</td><td>减少 21；优先查明失分结构</td></tr>
+<tr><td>英语</td><td>62.5（折算）</td><td>76.5 / 120（笔试）</td><td>计分口径不同，不直接计算涨跌</td></tr>
+<tr><td>物理</td><td>36 / 100</td><td>27 / 100</td><td>减少 9；优先排查基础模型与实验题</td></tr>
+<tr><td>化学</td><td>57（原记录）</td><td>31 原始 / 60 赋分</td><td>分数类型不同，不直接相减</td></tr>
+<tr><td>生物</td><td>60（原记录）</td><td>39 原始</td><td>口径不同，不直接相减</td></tr>
+</table>
+</div>
+</section>
+
+<section class="section" id="english">
+<div class="section-head"><h2>英语三模笔试专项诊断</h2><span class="tag">作文待补</span></div>
+<div class="grid two">
+<div class="card">
+<h3>已确认的试卷信息</h3>
+<div class="three">
+<div><div class="small">笔试分</div><div style="font-size:25px;font-weight:850">76.5</div></div>
+<div><div class="small">卷面满分</div><div style="font-size:25px;font-weight:850">120</div></div>
+<div><div class="small">得分率</div><div style="font-size:25px;font-weight:850">63.75%</div></div>
+</div>
+<p class="small">题卷标注 8 页、120 分钟。红笔为批改正确答案，黑笔为学生原始作答。</p>
+<h3 style="margin-top:15px">卷面结构</h3>
+<table>
+<tr><th>模块</th><th>分值</th></tr>
+<tr><td>阅读理解（含七选五）</td><td class="num">50</td></tr>
+<tr><td>完形填空、语法填空</td><td class="num">30</td></tr>
+<tr><td>应用文、读后续写</td><td class="num">40</td></tr>
+</table>
+</div>
+<div class="card">
+<h3>诊断状态</h3>
+<ul>
+<li>已收到三模英语原卷 8 页。</li>
+<li>已确认黑笔为学生答案、红笔为正确答案。</li>
+<li>阅读、七选五、完形、语法填空可继续逐题核对。</li>
+<li>应用文与读后续写完整答题纸尚未收到，暂不评价作文真实得分。</li>
+<li>作文答题纸预计约 7 天后补充。</li>
+</ul>
+<div class="callout">本报告不展示未经逐题核实的客观题分项得分，也不使用早前的作文倒推估分作为正式成绩。拿到作文后再补足写作诊断。</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="forecast">
+<div class="section-head"><h2>进步评价与预测口径</h2><span class="tag red">暂缓新增预测校准</span></div>
+<div class="card">
+<h3>当前采用的基线</h3>
+<p>高二下期末 358.77 仍是项目原先设定的进步评分基线锚点。高二下期中 403.81 作为历史记录保留，不替换基线。</p>
+<h3 style="margin-top:15px">为什么三模暂不直接加入预测</h3>
+<ul>
+<li>三模考试日期未提供。</li>
+<li>三模赋分总分 363.5 与历史考试的总分类型需要进一步核对。</li>
+<li>英语本次记录的是 120 分制笔试卷面分，听说口语另计；历史英语分数口径并不完全相同。</li>
+<li>一模各分项与总分的原始/赋分标注也需要复核。</li>
+</ul>
+<div class="callout red">因此，V3 中的旧预测概率只作为历史快照，不作为本报告的最新预测结论。待总分和各科评分口径统一、确认哪些考试可比后，再重新计算，避免把原始分与赋分混在一起制造虚假的趋势。</div>
+</div>
+</section>
+
+<section class="section" id="actions">
+<div class="section-head"><h2>当前优先行动</h2><span class="note">按已有证据排序</span></div>
+<div class="card">
+<ol>
+<li><b>数学：</b>取得三模数学完整试卷、学生作答和评分细则；先判断 48 分主要丢在选择填空、基础解答，还是大题空白。</li>
+<li><b>物理：</b>按知识模块统计失分，优先检查基础概念、受力分析、运动过程与实验题。</li>
+<li><b>英语：</b>完成 8 页原卷逐题核对；作文答题纸到手后补充应用文和读后续写分析。</li>
+<li><b>数据校验：</b>补充高二下期中及三模考试日期；核对三模生物赋分、排名，以及英语听说成绩是否已计入总分。</li>
+<li><b>预测校准：</b>确认考试口径可比后，再将三模加入预测模型。不得为了增加样本数而强行标为可比。</li>
+</ol>
+<p class="small">学生学习条件：深圳寄宿；工作日无法使用电子设备；周末约 4–6 小时课外辅导；寒假预计每天 2–3 小时自主学习（以学校实际安排为准）。</p>
+</div>
+</section>
+
+<div class="footer">
+GAOKAO COACH · 2027届广东新高考学情与成绩档案 · 报告 V4<br>
+生成日期：2026-12-01 · 正式考试记录 5 次 · 约 324 分历史记录仅存档<br>
+本报告仅按已提供的成绩截图、试卷和用户更正整理；日期缺失、分项未显示或评分口径未核验之处均作明确标注。<br>
+可用浏览器打开并打印为 PDF。
+</div>
+</div></body></html>
