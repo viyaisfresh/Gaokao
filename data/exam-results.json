@@ -1,6 +1,82 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "student_exam_records": [
+    {
+      "exam_id": "grade_11_second_semester_midterm",
+      "exam_name": "高二下期中",
+      "exam_stage": "grade_11_midterm_exam",
+      "exam_date": null,
+      "date_note": "具体考试日期未在成绩截图中显示；用户确认此前误标为三模的 403.81 成绩实际属于高二下学期期中。",
+      "is_baseline": false,
+      "comparability": "incomparable",
+      "comparability_note": "跨学期历史成绩，原始/赋分与考试口径尚未完成统一核验；仅作历史档案，不参与当前趋势预测。",
+      "total": {
+        "score": 403.81,
+        "max_score": 749.96,
+        "score_type": "总分赋分成绩",
+        "class_rank": 18,
+        "school_rank": 778
+      },
+      "subjects": {
+        "chinese": {
+          "name": "语文",
+          "score": 94,
+          "max_score": 150,
+          "score_type": "科目分数",
+          "class_rank": 26,
+          "school_rank": 773
+        },
+        "math": {
+          "name": "数学",
+          "score": 70,
+          "max_score": 150,
+          "score_type": "科目分数",
+          "class_rank": 15,
+          "school_rank": 544
+        },
+        "english": {
+          "name": "英语",
+          "score": 73.81,
+          "max_score": 149.96,
+          "score_type": "折算分",
+          "class_rank": 36,
+          "school_rank": 795
+        },
+        "physics": {
+          "name": "物理",
+          "score": 42,
+          "max_score": 100,
+          "score_type": "科目分数",
+          "class_rank": 19,
+          "school_rank": 429
+        },
+        "chemistry": {
+          "name": "化学",
+          "score": 65,
+          "max_score": 100,
+          "score_type": "赋分成绩",
+          "class_rank": 10,
+          "school_rank": 471
+        },
+        "biology": {
+          "name": "生物",
+          "score": 59,
+          "max_score": 100,
+          "score_type": "赋分成绩",
+          "class_rank": 17,
+          "school_rank": 412
+        }
+      },
+      "source": {
+        "type": "user_uploaded_screenshot",
+        "transcribed": true
+      },
+      "verification": {
+        "subject_score_sum": 403.81,
+        "sum_matches_total": true,
+        "notes": "六科成绩相加为 403.81，与截图总分一致。该记录为高二下期中，不是高三三模。"
+      }
+    },
     {
       "exam_id": "grade_11_final",
       "exam_name": "高二下期末",
@@ -15,12 +91,36 @@
         "score_type": "总分"
       },
       "subjects": {
-        "chinese": {"name": "语文", "score": 65.5, "score_type": "科目分数"},
-        "math": {"name": "数学", "score": 52, "score_type": "科目分数"},
-        "english": {"name": "英语", "score": 74.27, "score_type": "折算分"},
-        "physics": {"name": "物理", "score": 42, "score_type": "科目分数"},
-        "chemistry": {"name": "化学", "score": 65, "score_type": "科目分数"},
-        "biology": {"name": "生物", "score": 60, "score_type": "科目分数"}
+        "chinese": {
+          "name": "语文",
+          "score": 65.5,
+          "score_type": "科目分数"
+        },
+        "math": {
+          "name": "数学",
+          "score": 52,
+          "score_type": "科目分数"
+        },
+        "english": {
+          "name": "英语",
+          "score": 74.27,
+          "score_type": "折算分"
+        },
+        "physics": {
+          "name": "物理",
+          "score": 42,
+          "score_type": "科目分数"
+        },
+        "chemistry": {
+          "name": "化学",
+          "score": 65,
+          "score_type": "科目分数"
+        },
+        "biology": {
+          "name": "生物",
+          "score": 60,
+          "score_type": "科目分数"
+        }
       },
       "source": {
         "type": "user_uploaded_screenshot",
@@ -98,8 +198,15 @@
         "notes": "六科分数相加为 363，与截图总分一致。"
       },
       "observations": {
-        "relative_strengths": ["语文 78.5", "数学 69", "生物 60"],
-        "priority_attention": ["物理 36", "英语折算分 62.5"],
+        "relative_strengths": [
+          "语文 78.5",
+          "数学 69",
+          "生物 60"
+        ],
+        "priority_attention": [
+          "物理 36",
+          "英语折算分 62.5"
+        ],
         "highlights": "生物学校排名 369，是六科中排名最靠前的科目",
         "gaps_to_targets": {
           "to_480_baseline": 117,
@@ -172,6 +279,103 @@
         "sum_matches_total": true,
         "notes": "六科分数相加与总分赋分成绩一致。"
       }
+    },
+    {
+      "exam_id": "mock_exam_3",
+      "exam_name": "三模",
+      "exam_stage": "third_mock_exam",
+      "exam_date": null,
+      "date_note": "具体考试日期未在成绩截图中显示；用户确认该成绩单为高三三模。",
+      "is_baseline": false,
+      "comparability": "incomparable",
+      "comparability_note": "新增记录先存档；虽提供原始总分与赋分总分，但尚未确认与既有可比考试的统一评分口径及英语听说拆分，不参与本轮预测重算。",
+      "total": {
+        "score": 363.5,
+        "raw_score": 312.5,
+        "max_score": 749.96,
+        "score_type": "总分赋分成绩",
+        "class_rank": 28,
+        "school_rank": 638
+      },
+      "subjects": {
+        "chinese": {
+          "name": "语文",
+          "score": 91,
+          "raw_score": 91,
+          "max_score": 150,
+          "score_type": "原始分",
+          "class_rank": 18,
+          "school_rank": 564
+        },
+        "math": {
+          "name": "数学",
+          "score": 48,
+          "raw_score": 48,
+          "max_score": 150,
+          "score_type": "原始分",
+          "class_rank": 23,
+          "school_rank": 588
+        },
+        "english": {
+          "name": "英语",
+          "score": 76.5,
+          "raw_score": 76.5,
+          "max_score": 120,
+          "score_type": "笔试卷面原始分",
+          "class_rank": 24,
+          "school_rank": 533,
+          "notes": "用户确认本次仅分析 120 分制笔试卷面；听说口语部分未在截图中单列。"
+        },
+        "physics": {
+          "name": "物理",
+          "score": 27,
+          "raw_score": 27,
+          "max_score": 100,
+          "score_type": "原始分",
+          "class_rank": 27,
+          "school_rank": 616
+        },
+        "chemistry": {
+          "name": "化学",
+          "score": 60,
+          "raw_score": 31,
+          "ranked_score": 60,
+          "max_score": 100,
+          "score_type": "赋分成绩",
+          "class_rank": 19,
+          "school_rank": 564
+        },
+        "biology": {
+          "name": "生物",
+          "score": 39,
+          "raw_score": 39,
+          "max_score": 100,
+          "score_type": "原始分",
+          "ranked_score_estimate": 61,
+          "ranked_score_verified": false,
+          "notes": "截图只显示原始分 39，未显示生物赋分及排名；61 为 363.5 总赋分扣除其余已知分项后的余额推算，不作为已核实分项。"
+        }
+      },
+      "source": {
+        "type": "user_uploaded_screenshot",
+        "transcribed": true
+      },
+      "verification": {
+        "raw_subject_score_sum": 312.5,
+        "raw_sum_matches_total": true,
+        "ranked_known_subtotal": 302.5,
+        "biology_ranked_score_balance_estimate": 61,
+        "notes": "六科截图所示原始分相加为 312.5，与原始总分一致。赋分总分 363.5；化学赋分 60 已确认。生物赋分截图未显示，61 仅为余额推算，未作为核实数据。"
+      }
     }
-  ]
+  ],
+  "data_correction": {
+    "corrected_at": "2026-12-01",
+    "note": "此前曾误标为三模的 403.81 实际为高二下学期期中；真正三模为原始总分 312.5、赋分总分 363.5。旧记录已更正分类，未删除历史成绩。",
+    "conventions": [
+      "成绩单未提供考试日期时 exam_date 使用 null，不以录入日期代替。",
+      "原始分与等级赋分分别保存；不可确认可比性时 comparability=incomparable，不进入趋势/预测计算。",
+      "三模英语 76.5 为用户确认的 120 分制笔试卷面分；听说口语分数未在成绩单中单列。"
+    ]
+  }
 }
