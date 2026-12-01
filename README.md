@@ -24,6 +24,7 @@ npm run typecheck
 - `lib/` — db.ts / scoring.ts / review-scheduler.ts / forecast.ts / constants.ts
 - `config/scoring.json` — 评分权重锁定（执行20/学习效果30/进步50）
 - `data/classical-list.json` — 教育部 60 篇古诗文清单
+- `data/exam-results.json` — 5 次正式考试记录（含原始分/赋分、排名和可比性）
 - `types/schema.ts` — TypeScript 类型定义
 
 ## 关键约束（不可违反）
@@ -38,6 +39,9 @@ npm run typecheck
 MVP 已完成核心闭环：录入 → 复测队列 → 评分 → 预测校准 → 数据导出。
 
 历史原型（`gaokao_coach_2027_report.html` 等）已废弃，不再作为正式材料。
+
+## 最新学情报告
+- [学情与成绩报告 V4](./docs/gaokao-coach-2027-report-v4.html)
 
 ## 参考文档
 - [Agent handoff prompt](./AGENT_HANDOFF_PROMPT.md)
